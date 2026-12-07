@@ -81,7 +81,7 @@ jobs:
       # embedded run: script with shellcheck, catching a defect in this file
       # before it reaches a run.
       - name: actionlint
-        uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7 # v2.2.0
+        uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2.3.0
 
       # This project has house Markdown rules: prose hard-wrapped
       # at 200 characters rather than markdownlint's 80-character default,
